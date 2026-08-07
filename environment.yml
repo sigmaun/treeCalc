@@ -1,0 +1,22 @@
+# Recreate with:
+#   conda env create -f environment.yml
+name: treecalc
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python>=3.11.*
+
+  - pandas>=2.3.3
+  # matplotlib-base is the closest match to the pip `matplotlib` wheel: same
+  # library, no Qt/GTK GUI stack. Swap to `matplotlib` if you need a desktop
+  # window backend instead of inline notebook plots.
+  - matplotlib-base>=3.11.1
+
+  - jupyterlab>=4.5.0
+
+  # Required to register this env as a selectable
+  # kernel in Anaconda Navigator / classic Jupyter Notebook.
+  - ipykernel>=7.0
+  - notebook>=7.0
